@@ -2,7 +2,8 @@ Welcome to the flauntbot wiki!
 
 # Contents
 
-[[Comparison of existing bots]]
+- [[Comparison of existing bots]]
+- [Comparison of MTProto to Bot API](https://docs.pyrogram.org/topics/mtproto-vs-botapi) (important takeaway: bot api makes you a client of a client)
 
 # About bots, users, and privacy
 1. Most bots are useless without "Access to messages", which allows them to see all (non-bot) messages. Consider: what use is a bot that can identify banned material in a group, if it can't see that material? What use is a bot that does one thing to every message (like listen for a keyword), if it can't see the messages?
