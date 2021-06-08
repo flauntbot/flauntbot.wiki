@@ -3,7 +3,8 @@ Welcome to the flauntbot wiki!
 # Contents
 
 - [[Comparison of existing bots]]
-- [Comparison of MTProto to Bot API](https://docs.pyrogram.org/topics/mtproto-vs-botapi) (important takeaway: bot api makes you a client of a client)
+- [Comparison of MTProto to Bot API](https://docs.pyrogram.org/topics/mtproto-vs-botapi) (external link with important takeaway: bot api makes you a client of a client and imposes special restrictions)
+- https://telegram.org/faq#q-can-i-get-telegram-39s-server-side-code -- explains why having source code for software someone else is running doesn't help you totally/perfectly verify its security implications (although it is still very helpful, which should be noted)
 
 # About bots, users, and privacy
 0. https://telegram.org/faq#q-are-bots-safe
